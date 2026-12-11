@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PQC &amp; security jobs · Netherlands</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #f6f5f1; --panel: #ffffff; --ink: #16181d; --muted: #646a75; --line: #e3e1da;
+    --accent: #4b3bd6; --accent-soft: #ebe8ff; --new: #0f8a5f; --new-soft: #dcf5ea;
+    --chip: #f0efea;
+    --c-pqc: #7c3aed; --c-sponsor: #2563eb; --c-security: #059669; --c-bigtech: #ea580c;
+    --c-academic: #b45309; --c-aggregator: #64748b; --c-quantum: #db2777;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111216; --panel: #1a1c22; --ink: #ecebe6; --muted: #9a9fa9; --line: #2b2e36;
+      --accent: #a99cff; --accent-soft: #2a2550; --new: #4ade9c; --new-soft: #133126; --chip: #24262d;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 64px; }
+  header h1 { font: 600 28px/1.2 ui-serif, Georgia, "Times New Roman", serif; margin: 0 0 6px; letter-spacing: -0.01em; }
+  header p { margin: 0; color: var(--muted); }
+  .stats { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0 18px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; min-width: 120px; }
+  .stat b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 13px; }
+  .controls { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 10px 0 12px; border-bottom: 1px solid var(--line); margin-bottom: 14px; }
+  .search { width: 100%; padding: 11px 14px; font-size: 15px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--panel); color: var(--ink); outline: none; }
+  .search:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .chip { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px;
+    padding: 5px 12px; font-size: 13px; cursor: pointer; user-select: none; }
+  .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  @media (prefers-color-scheme: dark) { .chip[aria-pressed="true"] { color: #111; } }
+  .chip .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+  .sep { width: 1px; background: var(--line); margin: 0 4px; }
+  .list { display: flex; flex-direction: column; gap: 8px; }
+  a.job { display: grid; grid-template-columns: 4px 1fr auto; gap: 14px; align-items: center; text-decoration: none; color: inherit;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px 14px 0; transition: border-color .12s, transform .12s; }
+  a.job:hover { border-color: var(--accent); transform: translateY(-1px); }
+  a.job:focus-visible { outline: 3px solid var(--accent-soft); border-color: var(--accent); }
+  .bar { align-self: stretch; border-radius: 0 3px 3px 0; }
+  .title { font-weight: 600; font-size: 16px; line-height: 1.35; }
+  .meta { color: var(--muted); font-size: 13.5px; margin-top: 3px; }
+  .meta .co { color: var(--ink); font-weight: 500; }
+  .tags { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 7px; }
+  .tag { font-size: 11.5px; padding: 2px 8px; border-radius: 6px; background: var(--chip); color: var(--muted); }
+  .tag.new { background: var(--new-soft); color: var(--new); font-weight: 600; }
+  .tag.intern { background: var(--accent-soft); color: var(--accent); }
+  .right { text-align: right; color: var(--muted); font-size: 12.5px; white-space: nowrap; }
+  .right .go { display: block; margin-top: 4px; color: var(--accent); font-weight: 600; font-size: 13px; }
+  .empty { text-align: center; padding: 48px 12px; color: var(--muted); background: var(--panel); border: 1px dashed var(--line); border-radius: 12px; }
+  details { margin-top: 36px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+  summary { cursor: pointer; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+  td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 500; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .ok { color: var(--new); } .err { color: #d14343; } .skip { color: var(--muted); }
+  @media (max-width: 640px) {
+    a.job { grid-template-columns: 4px 1fr; }
+    .right { grid-column: 2; text-align: left; }
+    .right .go { display: inline; margin-left: 8px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>PQC, quantum &amp; security jobs in the Netherlands</h1>
+    <p id="sub">Loading…</p>
+  </header>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="controls">
+    <input class="search" id="q" type="search" placeholder="Search title, company or city…" autocomplete="off">
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <details id="health">
+    <summary>Source status</summary>
+    <p class="meta">Every company the tracker checks on each run. An error usually means the company moved to a new job site; update its line in <code>companies.yaml</code>.</p>
+    <table><thead><tr><th>Source</th><th>Status</th><th class="num">Open jobs</th><th class="num">Matches</th><th>Read via</th></tr></thead><tbody id="htbody"></tbody></table>
+  </details>
+</div>
+
+<script>
+(() => {
+  const COLORS = { pqc: "var(--c-pqc)", sponsor: "var(--c-sponsor)", security: "var(--c-security)",
+    bigtech: "var(--c-bigtech)", academic: "var(--c-academic)", quantum: "var(--c-quantum)", aggregator: "var(--c-aggregator)" };
+  const state = { q: "", cats: new Set(), intern: false, crypto: false, quantum: false, fresh: false };
+  let data = { jobs: [], sources: [], categories: {} };
+
+  const el = (tag, props = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(props)) {
+      if (k === "class") n.className = v; else if (k === "style") n.style.cssText = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+    }
+    for (const kid of kids) if (kid != null) n.append(kid.nodeType ? kid : document.createTextNode(String(kid)));
+    return n;
+  };
+  const daysAgo = iso => (Date.now() - new Date(iso).getTime()) / 864e5;
+  const rel = iso => {
+    const d = daysAgo(iso);
+    if (d < 1/24) return "just now";
+    if (d < 1) return Math.round(d * 24) + " h ago";
+    if (d < 2) return "yesterday";
+    if (d < 31) return Math.round(d) + " days ago";
+    return new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+  };
+  const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "#";
+
+  function chip(label, pressed, onclick, color) {
+    return el("button", { class: "chip", type: "button", "aria-pressed": String(pressed), onclick },
+      color ? el("span", { class: "dot", style: `background:${color}` }) : null, label);
+  }
+
+  function renderChips() {
+    const box = document.getElementById("chips");
+    box.replaceChildren();
+    const counts = {};
+    for (const j of data.jobs) counts[j.category] = (counts[j.category] || 0) + 1;
+    for (const [key, label] of Object.entries(data.categories)) {
+      if (!counts[key]) continue;
+      box.append(chip(`${label} · ${counts[key]}`, state.cats.has(key), () => {
+        state.cats.has(key) ? state.cats.delete(key) : state.cats.add(key); renderChips(); renderList();
+      }, COLORS[key]));
+    }
+    box.append(el("span", { class: "sep" }));
+    box.append(chip("Internships", state.intern, () => { state.intern = !state.intern; renderChips(); renderList(); }));
+    box.append(chip("Crypto / PQC in title", state.crypto, () => { state.crypto = !state.crypto; renderChips(); renderList(); }));
+    box.append(chip("Quantum in title", state.quantum, () => { state.quantum = !state.quantum; renderChips(); renderList(); }));
+    box.append(chip("Last 7 days", state.fresh, () => { state.fresh = !state.fresh; renderChips(); renderList(); }));
+  }
+
+  function matches(j) {
+    if (state.cats.size && !state.cats.has(j.category)) return false;
+    if (state.intern && !(j.tags || []).includes("internship")) return false;
+    if (state.crypto && !(j.tags || []).includes("crypto")) return false;
+    if (state.quantum && !(j.tags || []).includes("quantum")) return false;
+    if (state.fresh && daysAgo(j.first_seen) > 7) return false;
+    if (state.q) {
+      const hay = `${j.title} ${j.company} ${j.location}`.toLowerCase();
+      return state.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
+    }
+    return true;
+  }
+
+  function renderList() {
+    const list = document.getElementById("list");
+    const shown = data.jobs.filter(matches);
+    list.replaceChildren();
+    if (!shown.length) {
+      list.append(el("div", { class: "empty" }, data.jobs.length
+        ? "No postings match these filters."
+        : "No matching postings yet. The tracker checks every 3 hours."));
+      return;
+    }
+    for (const j of shown) {
+      const tags = el("div", { class: "tags" });
+      if (daysAgo(j.first_seen) <= 3) tags.append(el("span", { class: "tag new" }, "NEW"));
+      for (const t of j.tags || []) {
+        if (t === "open-level") continue;
+        tags.append(el("span", { class: "tag" + (t === "internship" ? " intern" : "") }, t));
+      }
+      if (j.salary) tags.append(el("span", { class: "tag" }, j.salary));
+      if (j.via) tags.append(el("span", { class: "tag" }, "via " + j.via));
+      list.append(el("a", { class: "job", href: safeUrl(j.url), target: "_blank", rel: "noopener noreferrer" },
+        el("div", { class: "bar", style: `background:${COLORS[j.category] || "var(--line)"}` }),
+        el("div", {},
+          el("div", { class: "title" }, j.title),
+          el("div", { class: "meta" }, el("span", { class: "co" }, j.company), j.location ? " · " + j.location : ""),
+          tags),
+        el("div", { class: "right" }, "found " + rel(j.first_seen), el("span", { class: "go" }, "Open posting ↗"))
+      ));
+    }
+  }
+
+  function renderTop() {
+    const upd = data.updated ? new Date(data.updated) : null;
+    document.getElementById("sub").textContent =
+      `Junior roles, paid internships and PhD posts in post-quantum cryptography, quantum computing and information security. ` +
+      (upd ? `Last checked ${upd.toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}.` : "");
+    const jobs = data.jobs;
+    const s = document.getElementById("stats");
+    s.replaceChildren(
+      el("div", { class: "stat" }, el("b", {}, jobs.length), el("span", {}, "open matches")),
+      el("div", { class: "stat" }, el("b", {}, jobs.filter(j => daysAgo(j.first_seen) <= 7).length), el("span", {}, "new this week")),
+      el("div", { class: "stat" }, el("b", {}, jobs.filter(j => (j.tags||[]).includes("internship")).length), el("span", {}, "internships")),
+      el("div", { class: "stat" }, el("b", {}, new Set(jobs.map(j => j.company)).size), el("span", {}, "companies hiring")),
+    );
+    const tb = document.getElementById("htbody");
+    tb.replaceChildren();
+    const order = { error: 0, skipped: 1, ok: 2 };
+    for (const h of [...data.sources].sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name))) {
+      tb.append(el("tr", {},
+        el("td", {}, h.name),
+        el("td", { class: h.status === "ok" ? "ok" : h.status === "error" ? "err" : "skip", title: h.error || "" },
+          h.status === "ok" ? "ok" : h.status + (h.error ? ": " + h.error.slice(0, 90) : "")),
+        el("td", { class: "num" }, h.total ?? "–"),
+        el("td", { class: "num" }, h.matched ?? "–"),
+        el("td", {}, (h.via || "").replace(/^page:https?:\/\//, "page: ").slice(0, 48))));
+    }
+  }
+
+  document.getElementById("q").addEventListener("input", e => { state.q = e.target.value.trim(); renderList(); });
+
+  fetch("jobs.json?t=" + Date.now()).then(r => r.json()).then(d => {
+    data = { jobs: d.jobs || [], sources: d.sources || [], categories: d.categories || {}, updated: d.updated };
+    renderTop(); renderChips(); renderList();
+  }).catch(() => {
+    document.getElementById("sub").textContent = "Couldn't load jobs.json yet. Run the workflow once (README step 3).";
+  });
+})();
+</script>
+</body>
+</html>
