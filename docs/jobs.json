@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:07:41+00:00",
+ "updated": "2026-12-17T19:47:30+00:00",
  "jobs": [
   {
    "company": "ESA (ESTEC Noordwijk)",
@@ -627,15 +627,15 @@
    "via": "greenhouse",
    "total": 5,
    "matched": 1,
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "name": "SandboxAQ",
    "status": "ok",
    "via": "ashby",
-   "total": 27,
+   "total": 26,
    "matched": 0,
-   "secs": 0.0
+   "secs": 0.1
   },
   {
    "name": "Zama",
@@ -643,7 +643,7 @@
    "via": "page:https://www.zama.org/careers",
    "total": 2,
    "matched": 0,
-   "secs": 2.0
+   "secs": 1.3
   },
   {
    "name": "CryptoNext Security",
@@ -651,7 +651,7 @@
    "via": "workable:cryptonext-security",
    "total": 7,
    "matched": 0,
-   "secs": 1.7
+   "secs": 1.6
   },
   {
    "name": "QuSecure",
@@ -659,7 +659,7 @@
    "via": "page:https://www.qusecure.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "name": "Crypto Quantique",
@@ -667,7 +667,7 @@
    "via": "page:https://www.cryptoquantique.com/careers/",
    "total": 5,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "name": "Keyfactor",
@@ -689,7 +689,7 @@
    "name": "Sectigo",
    "status": "ok",
    "via": "smartrecruiters",
-   "total": 34,
+   "total": 30,
    "matched": 0,
    "secs": 0.2
   },
@@ -699,7 +699,7 @@
    "via": "page:https://www.ibm.com/careers",
    "total": 9,
    "matched": 0,
-   "secs": 0.7
+   "secs": 0.4
   },
   {
    "name": "SSL.com",
@@ -707,7 +707,7 @@
    "via": "page:https://www.ssl.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.4
+   "secs": 1.0
   },
   {
    "name": "Cryptomathic",
@@ -723,7 +723,7 @@
    "via": "page:https://www.crypto4a.com/about/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.5
+   "secs": 15.8
   },
   {
    "name": "Entrust",
@@ -741,12 +741,15 @@
    "via": "html",
    "total": 9,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "OmniTrust",
-   "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='omnitrust.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='omnitrust.com', port=443) at 0x74e0c3fb0830>, 'Connection to omnitrust.com timed out. (connect timeout=25)'))"
+   "status": "ok",
+   "via": "page:https://www.omnitrust.com/careers/",
+   "total": 3,
+   "matched": 0,
+   "secs": 0.9
   },
   {
    "name": "PKI Solutions",
@@ -767,7 +770,7 @@
    "via": "page:https://www.unsungltd.com/careers",
    "total": 0,
    "matched": 0,
-   "secs": 1.8
+   "secs": 0.2
   },
   {
    "name": "Encryption Consulting",
@@ -775,7 +778,7 @@
    "via": "page:https://www.encryptionconsulting.com/careers/",
    "total": 4,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   {
    "name": "OpenSSL",
@@ -789,14 +792,17 @@
    "name": "QIZ Security",
    "status": "ok",
    "via": "page:https://qizsecurity.com/careers/",
-   "total": 4,
+   "total": 6,
    "matched": 0,
    "secs": 0.6
   },
   {
    "name": "AppViewX",
-   "status": "error",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.appviewx.com/"
+   "status": "ok",
+   "via": "greenhouse:appviewx",
+   "total": 15,
+   "matched": 0,
+   "secs": 0.2
   },
   {
    "name": "ANKATech",
@@ -813,8 +819,11 @@
   },
   {
    "name": "Noreg",
-   "status": "skipped",
-   "error": "no careers link found on homepage; set `url:` in companies.yaml"
+   "status": "ok",
+   "via": "page:http://noreg-inc.eu/solution/security-coach-11",
+   "total": 0,
+   "matched": 0,
+   "secs": 2.7
   },
   {
    "name": "TrustAsia",
@@ -827,7 +836,7 @@
    "via": "page:https://datawh.info/en/jobs/",
    "total": 0,
    "matched": 0,
-   "secs": 6.4
+   "secs": 5.7
   },
   {
    "name": "01 Communique",
@@ -840,7 +849,7 @@
    "via": "page:https://www.posdigicert.com.my/career",
    "total": 0,
    "matched": 0,
-   "secs": 1.2
+   "secs": 1.1
   },
   {
    "name": "NXP Semiconductors",
@@ -858,7 +867,7 @@
    "via": "page:https://www.fox-it.com/nl-en/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.9
+   "secs": 1.0
   },
   {
    "name": "Riscure (Keysight)",
@@ -881,7 +890,7 @@
    "via": "html",
    "total": 20,
    "matched": 0,
-   "secs": 0.1
+   "secs": 1.1
   },
   {
    "name": "Northwave",
@@ -905,7 +914,7 @@
    "via": "page:https://cybersecurity.bureauveritas.com/careers",
    "total": 28,
    "matched": 6,
-   "secs": 4.3
+   "secs": 3.7
   },
   {
    "name": "Computest",
@@ -913,7 +922,7 @@
    "via": "page:https://defion.security/nl/carrieres/",
    "total": 0,
    "matched": 0,
-   "secs": 0.8
+   "secs": 1.1
   },
   {
    "name": "Brightsight (SGS)",
@@ -921,7 +930,7 @@
    "via": "page:https://www.brightsight.com/careers",
    "total": 2,
    "matched": 0,
-   "secs": 1.4
+   "secs": 1.8
   },
   {
    "name": "Compumatica",
@@ -929,7 +938,7 @@
    "via": "page:https://join.compumatica.com/",
    "total": 1,
    "matched": 1,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "name": "TNO",
@@ -937,13 +946,13 @@
    "via": "page:https://www.tno.nl/en/careers/vacancies/",
    "total": 44,
    "matched": 0,
-   "secs": 0.9
+   "secs": 2.3
   },
   {
    "name": "Cloudflare",
    "status": "ok",
    "via": "greenhouse",
-   "total": 554,
+   "total": 555,
    "matched": 0,
    "secs": 0.1
   },
@@ -951,17 +960,14 @@
    "name": "Adyen",
    "status": "ok",
    "via": "greenhouse",
-   "total": 228,
+   "total": 220,
    "matched": 0,
    "secs": 0.0
   },
   {
    "name": "Booking.com",
-   "status": "ok",
-   "via": "page:https://careers.booking.com/",
-   "total": 20,
-   "matched": 0,
-   "secs": 1.3
+   "status": "error",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.booking.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.booking.com', port=443) at 0x70d6180d8140>, 'Connection to jobs.booking.com timed out. (connect timeout=25)'))"
   },
   {
    "name": "AcademicTransfer · cryptography",
@@ -969,7 +975,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 1.1
+   "secs": 1.5
   },
   {
    "name": "AcademicTransfer · post-quantum",
@@ -977,7 +983,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "name": "AcademicTransfer · cyber security",
@@ -985,7 +991,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "name": "Qblox",
@@ -993,7 +999,7 @@
    "via": "recruitee",
    "total": 18,
    "matched": 3,
-   "secs": 1.1
+   "secs": 1.0
   },
   {
    "name": "QuantWare",
@@ -1006,7 +1012,7 @@
    "via": "lever",
    "total": 27,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.4
   },
   {
    "name": "Quantinuum",
@@ -1014,7 +1020,7 @@
    "via": "lever",
    "total": 118,
    "matched": 0,
-   "secs": 1.2
+   "secs": 1.3
   },
   {
    "name": "Xanadu",
@@ -1022,7 +1028,7 @@
    "via": "html",
    "total": 1,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "name": "Qolab",
@@ -1030,7 +1036,7 @@
    "via": "page:https://qolab.ai/career",
    "total": 2,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.7
   },
   {
    "name": "QpiAI",
@@ -1043,7 +1049,7 @@
    "via": "page:https://www.classiq.io/careers-page",
    "total": 20,
    "matched": 0,
-   "secs": 1.2
+   "secs": 0.2
   },
   {
    "name": "Applied Quantum",
@@ -1074,7 +1080,7 @@
    "via": "html",
    "total": 25,
    "matched": 5,
-   "secs": 2.7
+   "secs": 2.5
   },
   {
    "name": "Quantum Delta NL jobs",
@@ -1087,7 +1093,7 @@
    "via": "html",
    "total": 19,
    "matched": 15,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "name": "Adzuna NL",
