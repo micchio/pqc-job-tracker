@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:15:49+00:00",
+ "updated": "2026-12-17T00:06:38+00:00",
  "jobs": [
   {
    "company": "Northwave",
@@ -16,22 +16,8 @@
   },
   {
    "company": "ESA (ESTEC Noordwijk)",
-   "title": "Czech National Graduate Trainee in Advanced Materials and Process Engineering",
-   "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-Advanced-Materials-and-Process-Engineering/1465921833/",
-   "location": "",
-   "posted": null,
-   "source": "page",
-   "tags": [
-    "junior",
-    "internship"
-   ],
-   "category": "academic",
-   "first_seen": "2026-12-15T12:01:34+00:00"
-  },
-  {
-   "company": "ESA (ESTEC Noordwijk)",
-   "title": "Czech National Graduate Trainee in AI-Assisted Flight Software Development",
-   "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-AI-Assisted-Flight-Software-Development/1465922033/",
+   "title": "Czech National Graduate Trainee in FDIR System Engineering",
+   "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-FDIR-System-Engineering/1465922233/",
    "location": "",
    "posted": null,
    "source": "page",
@@ -72,8 +58,22 @@
   },
   {
    "company": "ESA (ESTEC Noordwijk)",
-   "title": "Czech National Graduate Trainee in FDIR System Engineering",
-   "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-FDIR-System-Engineering/1465922233/",
+   "title": "Czech National Graduate Trainee in Advanced Materials and Process Engineering",
+   "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-Advanced-Materials-and-Process-Engineering/1465921833/",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "junior",
+    "internship"
+   ],
+   "category": "academic",
+   "first_seen": "2026-12-15T12:01:34+00:00"
+  },
+  {
+   "company": "ESA (ESTEC Noordwijk)",
+   "title": "Czech National Graduate Trainee in AI-Assisted Flight Software Development",
+   "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-AI-Assisted-Flight-Software-Development/1465922033/",
    "location": "",
    "posted": null,
    "source": "page",
@@ -666,7 +666,7 @@
    "via": "greenhouse",
    "total": 5,
    "matched": 1,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "name": "SandboxAQ",
@@ -682,7 +682,7 @@
    "via": "page:https://www.zama.org/careers",
    "total": 2,
    "matched": 0,
-   "secs": 1.2
+   "secs": 0.6
   },
   {
    "name": "CryptoNext Security",
@@ -690,7 +690,7 @@
    "via": "workable:cryptonext-security",
    "total": 7,
    "matched": 0,
-   "secs": 1.5
+   "secs": 1.7
   },
   {
    "name": "QuSecure",
@@ -698,7 +698,7 @@
    "via": "page:https://www.qusecure.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.1
   },
   {
    "name": "Crypto Quantique",
@@ -706,7 +706,7 @@
    "via": "page:https://www.cryptoquantique.com/careers/",
    "total": 5,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.5
   },
   {
    "name": "Keyfactor",
@@ -720,9 +720,9 @@
    "name": "DigiCert",
    "status": "ok",
    "via": "greenhouse",
-   "total": 41,
+   "total": 40,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "name": "Sectigo",
@@ -738,7 +738,7 @@
    "via": "page:https://www.ibm.com/careers",
    "total": 9,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "name": "SSL.com",
@@ -746,7 +746,7 @@
    "via": "page:https://www.ssl.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "name": "Cryptomathic",
@@ -754,7 +754,7 @@
    "via": "page:https://www.cryptomathic.com/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "name": "Crypto4A",
@@ -762,7 +762,7 @@
    "via": "page:https://www.crypto4a.com/about/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "name": "Entrust",
@@ -780,7 +780,7 @@
    "via": "html",
    "total": 9,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "name": "OmniTrust",
@@ -788,7 +788,7 @@
    "via": "page:https://www.omnitrust.com/careers/",
    "total": 3,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.7
   },
   {
    "name": "PKI Solutions",
@@ -796,7 +796,7 @@
    "via": "page:https://www.pkisolutions.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "name": "Q.security",
@@ -817,7 +817,7 @@
    "via": "page:https://www.encryptionconsulting.com/careers/",
    "total": 4,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.3
   },
   {
    "name": "OpenSSL",
@@ -825,7 +825,7 @@
    "via": "page:https://openssl.foundation/get-involved/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.9
+   "secs": 1.5
   },
   {
    "name": "QIZ Security",
@@ -837,11 +837,8 @@
   },
   {
    "name": "AppViewX",
-   "status": "ok",
-   "via": "greenhouse:appviewx",
-   "total": 14,
-   "matched": 0,
-   "secs": 0.3
+   "status": "error",
+   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.appviewx.com/"
   },
   {
    "name": "ANKATech",
@@ -849,7 +846,7 @@
    "via": "page:https://www.ankatech.co/en/start/partners",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.8
   },
   {
    "name": "CertiNext",
@@ -862,7 +859,7 @@
    "via": "page:http://noreg-inc.eu/solution/security-coach-11",
    "total": 0,
    "matched": 0,
-   "secs": 4.0
+   "secs": 1.5
   },
   {
    "name": "TrustAsia",
@@ -875,7 +872,7 @@
    "via": "page:https://datawh.info/en/jobs/",
    "total": 0,
    "matched": 0,
-   "secs": 5.6
+   "secs": 5.1
   },
   {
    "name": "01 Communique",
@@ -888,7 +885,7 @@
    "via": "page:https://www.posdigicert.com.my/career",
    "total": 0,
    "matched": 0,
-   "secs": 1.5
+   "secs": 1.2
   },
   {
    "name": "NXP Semiconductors",
@@ -906,7 +903,7 @@
    "via": "page:https://www.fox-it.com/nl-en/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.9
   },
   {
    "name": "Riscure (Keysight)",
@@ -921,7 +918,7 @@
   {
    "name": "Eye Security",
    "status": "error",
-   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "Orange Cyberdefense",
@@ -937,7 +934,7 @@
    "via": "html",
    "total": 25,
    "matched": 17,
-   "secs": 1.0
+   "secs": 1.1
   },
   {
    "name": "Hunt & Hackett",
@@ -945,7 +942,7 @@
    "via": "page:https://www.huntandhackett.com/jobs",
    "total": 1,
    "matched": 1,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "name": "Bureau Veritas Cybersecurity (Secura)",
@@ -953,7 +950,7 @@
    "via": "page:https://cybersecurity.bureauveritas.com/careers",
    "total": 27,
    "matched": 6,
-   "secs": 3.9
+   "secs": 4.0
   },
   {
    "name": "Computest",
@@ -961,7 +958,7 @@
    "via": "page:https://defion.security/nl/carrieres/",
    "total": 0,
    "matched": 0,
-   "secs": 0.9
+   "secs": 1.0
   },
   {
    "name": "Brightsight (SGS)",
@@ -969,7 +966,7 @@
    "via": "page:https://www.brightsight.com/careers",
    "total": 2,
    "matched": 0,
-   "secs": 1.1
+   "secs": 1.5
   },
   {
    "name": "Compumatica",
@@ -977,7 +974,7 @@
    "via": "page:https://join.compumatica.com/",
    "total": 1,
    "matched": 1,
-   "secs": 0.9
+   "secs": 1.0
   },
   {
    "name": "TNO",
@@ -985,13 +982,13 @@
    "via": "page:https://www.tno.nl/en/careers/vacancies/",
    "total": 44,
    "matched": 0,
-   "secs": 1.0
+   "secs": 2.2
   },
   {
    "name": "Cloudflare",
    "status": "ok",
    "via": "greenhouse",
-   "total": 554,
+   "total": 558,
    "matched": 0,
    "secs": 0.1
   },
@@ -999,9 +996,9 @@
    "name": "Adyen",
    "status": "ok",
    "via": "greenhouse",
-   "total": 230,
+   "total": 228,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "name": "Booking.com",
@@ -1017,7 +1014,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.9
+   "secs": 1.1
   },
   {
    "name": "AcademicTransfer · post-quantum",
@@ -1033,7 +1030,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.8
   },
   {
    "name": "Qblox",
@@ -1041,7 +1038,7 @@
    "via": "recruitee",
    "total": 18,
    "matched": 3,
-   "secs": 0.8
+   "secs": 1.1
   },
   {
    "name": "QuantWare",
@@ -1054,7 +1051,7 @@
    "via": "lever",
    "total": 28,
    "matched": 0,
-   "secs": 3.7
+   "secs": 0.5
   },
   {
    "name": "Quantinuum",
@@ -1062,7 +1059,7 @@
    "via": "lever",
    "total": 118,
    "matched": 0,
-   "secs": 1.0
+   "secs": 1.2
   },
   {
    "name": "Xanadu",
@@ -1078,7 +1075,7 @@
    "via": "page:https://qolab.ai/career",
    "total": 2,
    "matched": 0,
-   "secs": 0.5
+   "secs": 0.9
   },
   {
    "name": "QpiAI",
@@ -1091,7 +1088,7 @@
    "via": "page:https://www.classiq.io/careers-page",
    "total": 20,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "name": "Applied Quantum",
@@ -1099,7 +1096,7 @@
    "via": "page:https://appliedquantum.com/quantum-jobs",
    "total": 2,
    "matched": 0,
-   "secs": 2.6
+   "secs": 0.2
   },
   {
    "name": "Quantum Security Defence",
@@ -1122,7 +1119,7 @@
    "via": "html",
    "total": 25,
    "matched": 5,
-   "secs": 2.2
+   "secs": 2.5
   },
   {
    "name": "Quantum Delta NL jobs",
