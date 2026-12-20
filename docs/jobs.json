@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-20T12:18:41+00:00",
+ "updated": "2026-12-20T19:21:16+00:00",
  "jobs": [
+  {
+   "company": "Quantum Jobs List (NL)",
+   "title": "Researcher/Engineer: AI for biomolecular modelling & simulation Microsoft",
+   "url": "https://www.quantumjobslist.com/job/researcher-engineer-ai-for-biomolecular-modelling-simulation",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "open-level"
+   ],
+   "category": "quantum",
+   "first_seen": "2026-12-20T19:21:16+00:00"
+  },
   {
    "company": "Northwave",
    "title": "Jr. Business Security Consultant",
@@ -13,48 +26,6 @@
    ],
    "category": "security",
    "first_seen": "2026-12-18T09:39:34+00:00"
-  },
-  {
-   "company": "ESA (ESTEC Noordwijk)",
-   "title": "Intern in the Future Missions and Architecture Department - Microwave Instruments Section",
-   "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-and-Architecture-Department-Microwave-Instruments-Section/1452877933/",
-   "location": "",
-   "posted": null,
-   "source": "page",
-   "tags": [
-    "junior",
-    "internship"
-   ],
-   "category": "academic",
-   "first_seen": "2026-12-15T12:01:34+00:00"
-  },
-  {
-   "company": "ESA (ESTEC Noordwijk)",
-   "title": "Czech National Graduate Trainee in FDIR System Engineering",
-   "url": "https://jobs.esa.int/job/Noordwijk-Czech-National-Graduate-Trainee-in-FDIR-System-Engineering/1465922233/",
-   "location": "",
-   "posted": null,
-   "source": "page",
-   "tags": [
-    "junior",
-    "internship"
-   ],
-   "category": "academic",
-   "first_seen": "2026-12-15T12:01:34+00:00"
-  },
-  {
-   "company": "ESA (ESTEC Noordwijk)",
-   "title": "Intern in the Quality Department - Resilience, Navigation & Communication Product Assurance Section",
-   "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Quality-Department-Resilience%2C-Navigation-&-Communication-Product-Assurance-Section/1452883633/",
-   "location": "",
-   "posted": null,
-   "source": "page",
-   "tags": [
-    "junior",
-    "internship"
-   ],
-   "category": "academic",
-   "first_seen": "2026-12-15T12:01:34+00:00"
   },
   {
    "company": "PQShield",
@@ -467,20 +438,6 @@
   },
   {
    "company": "Quantum Jobs List (NL)",
-   "title": "Quantum Design Engineer Quantware",
-   "url": "https://www.quantumjobslist.com/job/quantum-design-engineer",
-   "location": "",
-   "posted": null,
-   "source": "page",
-   "tags": [
-    "open-level",
-    "quantum"
-   ],
-   "category": "quantum",
-   "first_seen": "2026-12-11T17:46:28+00:00"
-  },
-  {
-   "company": "Quantum Jobs List (NL)",
    "title": "General/Other",
    "url": "https://www.quantumjobslist.com/jobs/general-other",
    "location": "",
@@ -612,7 +569,7 @@
    "via": "greenhouse",
    "total": 5,
    "matched": 1,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "name": "SandboxAQ",
@@ -636,7 +593,7 @@
    "via": "workable:cryptonext-security",
    "total": 7,
    "matched": 0,
-   "secs": 1.6
+   "secs": 1.3
   },
   {
    "name": "QuSecure",
@@ -652,7 +609,7 @@
    "via": "page:https://www.cryptoquantique.com/careers/",
    "total": 5,
    "matched": 0,
-   "secs": 0.4
+   "secs": 1.0
   },
   {
    "name": "Keyfactor",
@@ -668,7 +625,7 @@
    "via": "greenhouse",
    "total": 37,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "name": "Sectigo",
@@ -692,7 +649,7 @@
    "via": "page:https://www.ssl.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "name": "Cryptomathic",
@@ -700,7 +657,7 @@
    "via": "page:https://www.cryptomathic.com/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "name": "Crypto4A",
@@ -708,7 +665,7 @@
    "via": "page:https://www.crypto4a.com/about/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.3
   },
   {
    "name": "Entrust",
@@ -726,7 +683,7 @@
    "via": "html",
    "total": 9,
    "matched": 0,
-   "secs": 0.9
+   "secs": 0.3
   },
   {
    "name": "OmniTrust",
@@ -734,7 +691,7 @@
    "via": "page:https://www.omnitrust.com/careers/",
    "total": 3,
    "matched": 0,
-   "secs": 0.8
+   "secs": 0.4
   },
   {
    "name": "PKI Solutions",
@@ -755,7 +712,7 @@
    "via": "page:https://www.unsungltd.com/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.1
   },
   {
    "name": "Encryption Consulting",
@@ -763,7 +720,7 @@
    "via": "page:https://www.encryptionconsulting.com/careers/",
    "total": 4,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "name": "OpenSSL",
@@ -771,7 +728,7 @@
    "via": "page:https://openssl.foundation/get-involved/careers",
    "total": 0,
    "matched": 0,
-   "secs": 1.2
+   "secs": 0.8
   },
   {
    "name": "QIZ Security",
@@ -779,7 +736,7 @@
    "via": "page:https://qizsecurity.com/careers/",
    "total": 6,
    "matched": 0,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "name": "AppViewX",
@@ -787,7 +744,7 @@
    "via": "greenhouse:appviewx",
    "total": 14,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "name": "ANKATech",
@@ -795,7 +752,7 @@
    "via": "page:https://www.ankatech.co/en/start/partners",
    "total": 0,
    "matched": 0,
-   "secs": 1.0
+   "secs": 0.4
   },
   {
    "name": "CertiNext",
@@ -808,7 +765,7 @@
    "via": "page:http://noreg-inc.eu/solution/security-coach-11",
    "total": 0,
    "matched": 0,
-   "secs": 2.2
+   "secs": 1.6
   },
   {
    "name": "TrustAsia",
@@ -821,7 +778,7 @@
    "via": "page:https://datawh.info/en/jobs/",
    "total": 0,
    "matched": 0,
-   "secs": 5.0
+   "secs": 4.9
   },
   {
    "name": "01 Communique",
@@ -834,7 +791,7 @@
    "via": "page:https://www.posdigicert.com.my/career",
    "total": 0,
    "matched": 0,
-   "secs": 1.2
+   "secs": 1.4
   },
   {
    "name": "NXP Semiconductors",
@@ -852,7 +809,7 @@
    "via": "page:https://www.fox-it.com/nl-en/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "name": "Riscure (Keysight)",
@@ -875,7 +832,7 @@
    "via": "html",
    "total": 20,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "name": "Northwave",
@@ -883,7 +840,7 @@
    "via": "html",
    "total": 24,
    "matched": 15,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "name": "Hunt & Hackett",
@@ -891,7 +848,7 @@
    "via": "page:https://www.huntandhackett.com/jobs",
    "total": 1,
    "matched": 1,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "name": "Bureau Veritas Cybersecurity (Secura)",
@@ -899,7 +856,7 @@
    "via": "page:https://cybersecurity.bureauveritas.com/careers",
    "total": 28,
    "matched": 6,
-   "secs": 3.9
+   "secs": 3.4
   },
   {
    "name": "Computest",
@@ -907,7 +864,7 @@
    "via": "page:https://defion.security/nl/carrieres/",
    "total": 0,
    "matched": 0,
-   "secs": 1.0
+   "secs": 0.6
   },
   {
    "name": "Brightsight (SGS)",
@@ -915,7 +872,7 @@
    "via": "page:https://www.brightsight.com/careers",
    "total": 2,
    "matched": 0,
-   "secs": 1.4
+   "secs": 1.0
   },
   {
    "name": "Compumatica",
@@ -923,7 +880,7 @@
    "via": "page:https://join.compumatica.com/",
    "total": 1,
    "matched": 1,
-   "secs": 0.9
+   "secs": 0.6
   },
   {
    "name": "TNO",
@@ -931,7 +888,7 @@
    "via": "page:https://www.tno.nl/en/careers/vacancies/",
    "total": 43,
    "matched": 0,
-   "secs": 1.0
+   "secs": 0.6
   },
   {
    "name": "Cloudflare",
@@ -947,7 +904,7 @@
    "via": "greenhouse",
    "total": 207,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "name": "Booking.com",
@@ -968,7 +925,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "name": "AcademicTransfer · cyber security",
@@ -984,7 +941,7 @@
    "via": "recruitee",
    "total": 18,
    "matched": 3,
-   "secs": 1.2
+   "secs": 0.7
   },
   {
    "name": "QuantWare",
@@ -997,7 +954,7 @@
    "via": "lever",
    "total": 27,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   {
    "name": "Quantinuum",
@@ -1005,7 +962,7 @@
    "via": "lever",
    "total": 123,
    "matched": 0,
-   "secs": 1.2
+   "secs": 0.8
   },
   {
    "name": "Xanadu",
@@ -1013,7 +970,7 @@
    "via": "html",
    "total": 1,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "name": "Qolab",
@@ -1021,7 +978,7 @@
    "via": "page:https://qolab.ai/career",
    "total": 2,
    "matched": 0,
-   "secs": 0.7
+   "secs": 0.4
   },
   {
    "name": "QpiAI",
@@ -1034,7 +991,7 @@
    "via": "page:https://www.classiq.io/careers-page",
    "total": 20,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "name": "Applied Quantum",
@@ -1042,7 +999,7 @@
    "via": "page:https://appliedquantum.com/quantum-jobs",
    "total": 2,
    "matched": 0,
-   "secs": 2.0
+   "secs": 0.2
   },
   {
    "name": "Quantum Security Defence",
@@ -1061,11 +1018,8 @@
   },
   {
    "name": "ESA (ESTEC Noordwijk)",
-   "status": "ok",
-   "via": "html",
-   "total": 25,
-   "matched": 3,
-   "secs": 2.1
+   "status": "error",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&locationsearch=Noordwijk (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.esa.int', port=443) at 0x7fa0f61d5040>, 'Connection to jobs.esa.int timed out. (connect timeout=25)'))"
   },
   {
    "name": "Quantum Delta NL jobs",
