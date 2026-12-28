@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:06:59+00:00",
+ "updated": "2026-12-28T11:31:20+00:00",
  "jobs": [
   {
    "company": "Northwave",
@@ -178,19 +178,6 @@
    "company": "Northwave",
    "title": "Unsolicited application - We like to be surprised!",
    "url": "https://careers.northwave-cybersecurity.com/l/nl/o/initiativbewerbung-mwd-wir-lassen-uns-gerne-uberraschen",
-   "location": "",
-   "posted": null,
-   "source": "page",
-   "tags": [
-    "open-level"
-   ],
-   "category": "security",
-   "first_seen": "2026-12-11T17:46:28+00:00"
-  },
-  {
-   "company": "Northwave",
-   "title": "Projectmanager",
-   "url": "https://careers.northwave-cybersecurity.com/l/nl/o/projectmanager",
    "location": "",
    "posted": null,
    "source": "page",
@@ -680,7 +667,7 @@
    "via": "page:https://www.zama.org/careers",
    "total": 2,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "name": "CryptoNext Security",
@@ -688,7 +675,7 @@
    "via": "workable:cryptonext-security",
    "total": 7,
    "matched": 0,
-   "secs": 1.2
+   "secs": 1.5
   },
   {
    "name": "QuSecure",
@@ -704,13 +691,13 @@
    "via": "page:https://www.cryptoquantique.com/careers/",
    "total": 5,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "Keyfactor",
    "status": "ok",
    "via": "greenhouse",
-   "total": 33,
+   "total": 32,
    "matched": 0,
    "secs": 0.1
   },
@@ -720,7 +707,7 @@
    "via": "greenhouse",
    "total": 34,
    "matched": 0,
-   "secs": 0.0
+   "secs": 0.1
   },
   {
    "name": "Sectigo",
@@ -728,7 +715,7 @@
    "via": "smartrecruiters",
    "total": 27,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "name": "IBM",
@@ -736,7 +723,7 @@
    "via": "page:https://www.ibm.com/careers",
    "total": 9,
    "matched": 0,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "name": "SSL.com",
@@ -744,7 +731,7 @@
    "via": "page:https://www.ssl.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "name": "Cryptomathic",
@@ -752,7 +739,7 @@
    "via": "page:https://www.cryptomathic.com/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 1.9
   },
   {
    "name": "Crypto4A",
@@ -786,7 +773,7 @@
    "via": "page:https://www.omnitrust.com/careers/",
    "total": 5,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "name": "PKI Solutions",
@@ -807,7 +794,7 @@
    "via": "page:https://www.unsungltd.com/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "name": "Encryption Consulting",
@@ -815,7 +802,7 @@
    "via": "page:https://www.encryptionconsulting.com/careers/",
    "total": 4,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "name": "OpenSSL",
@@ -823,7 +810,7 @@
    "via": "page:https://openssl.foundation/get-involved/careers",
    "total": 0,
    "matched": 0,
-   "secs": 1.4
+   "secs": 1.1
   },
   {
    "name": "QIZ Security",
@@ -831,7 +818,7 @@
    "via": "page:https://qizsecurity.com/careers/",
    "total": 10,
    "matched": 0,
-   "secs": 0.5
+   "secs": 0.6
   },
   {
    "name": "AppViewX",
@@ -847,7 +834,7 @@
    "via": "page:https://www.ankatech.co/en/start/partners",
    "total": 0,
    "matched": 0,
-   "secs": 1.1
+   "secs": 0.7
   },
   {
    "name": "CertiNext",
@@ -860,7 +847,7 @@
    "via": "page:http://noreg-inc.eu/solution/security-coach-11",
    "total": 0,
    "matched": 0,
-   "secs": 1.7
+   "secs": 2.2
   },
   {
    "name": "TrustAsia",
@@ -873,7 +860,7 @@
    "via": "page:https://datawh.info/en/jobs/",
    "total": 0,
    "matched": 0,
-   "secs": 4.1
+   "secs": 4.3
   },
   {
    "name": "01 Communique",
@@ -901,7 +888,7 @@
    "via": "page:https://www.fox-it.com/nl-en/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.5
+   "secs": 0.7
   },
   {
    "name": "Riscure (Keysight)",
@@ -924,14 +911,14 @@
    "via": "html",
    "total": 20,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "name": "Northwave",
    "status": "ok",
    "via": "html",
-   "total": 27,
-   "matched": 17,
+   "total": 26,
+   "matched": 16,
    "secs": 0.8
   },
   {
@@ -940,7 +927,7 @@
    "via": "page:https://www.huntandhackett.com/jobs",
    "total": 1,
    "matched": 1,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "name": "Bureau Veritas Cybersecurity (Secura)",
@@ -948,7 +935,7 @@
    "via": "page:https://cybersecurity.bureauveritas.com/careers",
    "total": 35,
    "matched": 6,
-   "secs": 2.6
+   "secs": 4.8
   },
   {
    "name": "Computest",
@@ -964,7 +951,7 @@
    "via": "page:https://www.brightsight.com/careers",
    "total": 2,
    "matched": 0,
-   "secs": 1.0
+   "secs": 1.4
   },
   {
    "name": "Compumatica",
@@ -972,7 +959,7 @@
    "via": "page:https://join.compumatica.com/",
    "total": 1,
    "matched": 1,
-   "secs": 0.6
+   "secs": 0.8
   },
   {
    "name": "TNO",
@@ -980,7 +967,7 @@
    "via": "page:https://www.tno.nl/en/careers/vacancies/",
    "total": 43,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.7
   },
   {
    "name": "Cloudflare",
@@ -994,9 +981,9 @@
    "name": "Adyen",
    "status": "ok",
    "via": "greenhouse",
-   "total": 193,
+   "total": 197,
    "matched": 0,
-   "secs": 0.0
+   "secs": 0.1
   },
   {
    "name": "Booking.com",
@@ -1009,7 +996,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.9
+   "secs": 1.0
   },
   {
    "name": "AcademicTransfer · post-quantum",
@@ -1017,7 +1004,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.5
+   "secs": 0.7
   },
   {
    "name": "AcademicTransfer · cyber security",
@@ -1025,7 +1012,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.8
   },
   {
    "name": "Qblox",
@@ -1033,7 +1020,7 @@
    "via": "recruitee",
    "total": 21,
    "matched": 5,
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "name": "QuantWare",
@@ -1046,15 +1033,15 @@
    "via": "lever",
    "total": 25,
    "matched": 0,
-   "secs": 0.5
+   "secs": 1.5
   },
   {
    "name": "Quantinuum",
    "status": "ok",
    "via": "lever",
-   "total": 122,
+   "total": 121,
    "matched": 0,
-   "secs": 0.8
+   "secs": 0.9
   },
   {
    "name": "Xanadu",
@@ -1062,7 +1049,7 @@
    "via": "html",
    "total": 1,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "name": "Qolab",
@@ -1070,7 +1057,7 @@
    "via": "page:https://qolab.ai/career",
    "total": 2,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.8
   },
   {
    "name": "QpiAI",
@@ -1091,7 +1078,7 @@
    "via": "page:https://appliedquantum.com/quantum-jobs",
    "total": 2,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.7
   },
   {
    "name": "Quantum Security Defence",
@@ -1114,7 +1101,7 @@
    "via": "html",
    "total": 25,
    "matched": 2,
-   "secs": 1.3
+   "secs": 1.8
   },
   {
    "name": "Quantum Delta NL jobs",
@@ -1127,7 +1114,7 @@
    "via": "html",
    "total": 19,
    "matched": 16,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "name": "Adzuna NL",
