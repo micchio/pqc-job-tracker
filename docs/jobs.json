@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:39:18+00:00",
+ "updated": "2026-12-31T06:23:35+00:00",
  "jobs": [
   {
    "company": "Northwave",
@@ -660,7 +660,7 @@
    "via": "ashby",
    "total": 26,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "name": "Zama",
@@ -716,7 +716,7 @@
    "via": "smartrecruiters",
    "total": 28,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.2
   },
   {
    "name": "IBM",
@@ -724,7 +724,7 @@
    "via": "page:https://www.ibm.com/careers",
    "total": 9,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "name": "SSL.com",
@@ -740,7 +740,7 @@
    "via": "page:https://www.cryptomathic.com/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "name": "Crypto4A",
@@ -774,7 +774,7 @@
    "via": "page:https://www.omnitrust.com/careers/",
    "total": 5,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "name": "PKI Solutions",
@@ -803,7 +803,7 @@
    "via": "page:https://www.encryptionconsulting.com/careers/",
    "total": 4,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "name": "OpenSSL",
@@ -811,7 +811,7 @@
    "via": "page:https://openssl.foundation/get-involved/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 1.8
   },
   {
    "name": "QIZ Security",
@@ -819,7 +819,7 @@
    "via": "page:https://qizsecurity.com/careers/",
    "total": 10,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "name": "AppViewX",
@@ -827,7 +827,7 @@
    "via": "greenhouse:appviewx",
    "total": 14,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "name": "ANKATech",
@@ -835,7 +835,7 @@
    "via": "page:https://www.ankatech.co/en/start/partners",
    "total": 0,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.5
   },
   {
    "name": "CertiNext",
@@ -861,7 +861,7 @@
    "via": "page:https://datawh.info/en/jobs/",
    "total": 0,
    "matched": 0,
-   "secs": 4.1
+   "secs": 4.2
   },
   {
    "name": "01 Communique",
@@ -912,7 +912,7 @@
    "via": "html",
    "total": 20,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.5
   },
   {
    "name": "Northwave",
@@ -920,7 +920,7 @@
    "via": "html",
    "total": 26,
    "matched": 16,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "name": "Hunt & Hackett",
@@ -936,7 +936,7 @@
    "via": "page:https://cybersecurity.bureauveritas.com/careers",
    "total": 35,
    "matched": 6,
-   "secs": 3.3
+   "secs": 2.4
   },
   {
    "name": "Computest",
@@ -944,7 +944,7 @@
    "via": "page:https://defion.security/nl/carrieres/",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "name": "Brightsight (SGS)",
@@ -952,7 +952,7 @@
    "via": "page:https://www.brightsight.com/careers",
    "total": 2,
    "matched": 0,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "name": "Compumatica",
@@ -960,7 +960,7 @@
    "via": "page:https://join.compumatica.com/",
    "total": 1,
    "matched": 1,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "name": "TNO",
@@ -994,7 +994,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.8
+   "secs": 0.9
   },
   {
    "name": "AcademicTransfer · post-quantum",
@@ -1010,7 +1010,7 @@
    "via": "html",
    "total": 0,
    "matched": 0,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "name": "Qblox",
@@ -1031,7 +1031,7 @@
    "via": "lever",
    "total": 25,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.7
   },
   {
    "name": "Quantinuum",
@@ -1039,7 +1039,7 @@
    "via": "lever",
    "total": 122,
    "matched": 0,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "name": "Xanadu",
@@ -1076,7 +1076,7 @@
    "via": "page:https://appliedquantum.com/quantum-jobs",
    "total": 2,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "name": "Quantum Security Defence",
@@ -1099,7 +1099,7 @@
    "via": "html",
    "total": 25,
    "matched": 2,
-   "secs": 1.5
+   "secs": 1.4
   },
   {
    "name": "Quantum Delta NL jobs",
