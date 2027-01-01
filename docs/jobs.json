@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:59:30+00:00",
+ "updated": "2027-01-01T17:26:09+00:00",
  "jobs": [
   {
    "company": "Northwave",
@@ -306,6 +306,84 @@
    "first_seen": "2026-12-11T17:46:28+00:00"
   },
   {
+   "company": "Bureau Veritas Cybersecurity (Secura)",
+   "title": "Business Continuity & Resilience Consultant Netherlands",
+   "url": "https://cybersecurity.bureauveritas.com/careers/business-continuity-resilience-consultant",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "open-level"
+   ],
+   "category": "security",
+   "first_seen": "2026-12-11T17:46:28+00:00"
+  },
+  {
+   "company": "Bureau Veritas Cybersecurity (Secura)",
+   "title": "OT Security Consultant Netherlands",
+   "url": "https://cybersecurity.bureauveritas.com/careers/ot-security-consultant",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "open-level"
+   ],
+   "category": "security",
+   "first_seen": "2026-12-11T17:46:28+00:00"
+  },
+  {
+   "company": "Bureau Veritas Cybersecurity (Secura)",
+   "title": "Product Security Consultant Netherlands",
+   "url": "https://cybersecurity.bureauveritas.com/careers/product-security-consultant",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "open-level"
+   ],
+   "category": "security",
+   "first_seen": "2026-12-11T17:46:28+00:00"
+  },
+  {
+   "company": "Bureau Veritas Cybersecurity (Secura)",
+   "title": "Information Security Officer for Secondment Services Netherlands",
+   "url": "https://cybersecurity.bureauveritas.com/careers/information-security-officer-voor-detacheringsdiensten",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "open-level"
+   ],
+   "category": "security",
+   "first_seen": "2026-12-11T17:46:28+00:00"
+  },
+  {
+   "company": "Bureau Veritas Cybersecurity (Secura)",
+   "title": "Offensive Security Specialist Defense & Safety Netherlands",
+   "url": "https://cybersecurity.bureauveritas.com/careers/offensive-security-specialist-defense-safety",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "open-level"
+   ],
+   "category": "security",
+   "first_seen": "2026-12-11T17:46:28+00:00"
+  },
+  {
+   "company": "Bureau Veritas Cybersecurity (Secura)",
+   "title": "Product Security Specialist Netherlands",
+   "url": "https://cybersecurity.bureauveritas.com/careers/product-security-specialist",
+   "location": "",
+   "posted": null,
+   "source": "page",
+   "tags": [
+    "open-level"
+   ],
+   "category": "security",
+   "first_seen": "2026-12-11T17:46:28+00:00"
+  },
+  {
    "company": "Compumatica",
    "title": "Bekijk vacature",
    "url": "https://join.compumatica.com/vacature/open-sollicitatie",
@@ -574,7 +652,7 @@
    "via": "greenhouse",
    "total": 5,
    "matched": 1,
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "name": "SandboxAQ",
@@ -590,7 +668,7 @@
    "via": "page:https://www.zama.org/careers",
    "total": 2,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.3
   },
   {
    "name": "CryptoNext Security",
@@ -598,7 +676,7 @@
    "via": "workable:cryptonext-security",
    "total": 7,
    "matched": 0,
-   "secs": 1.7
+   "secs": 1.4
   },
   {
    "name": "QuSecure",
@@ -614,7 +692,7 @@
    "via": "page:https://www.cryptoquantique.com/careers/",
    "total": 5,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.6
   },
   {
    "name": "Keyfactor",
@@ -630,7 +708,7 @@
    "via": "greenhouse",
    "total": 34,
    "matched": 0,
-   "secs": 0.0
+   "secs": 0.1
   },
   {
    "name": "Sectigo",
@@ -638,7 +716,7 @@
    "via": "smartrecruiters",
    "total": 28,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "name": "IBM",
@@ -654,7 +732,7 @@
    "via": "page:https://www.ssl.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "name": "Cryptomathic",
@@ -670,7 +748,7 @@
    "via": "page:https://www.crypto4a.com/about/careers",
    "total": 0,
    "matched": 0,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "name": "Entrust",
@@ -688,12 +766,15 @@
    "via": "html",
    "total": 9,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.7
   },
   {
    "name": "OmniTrust",
-   "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='omnitrust.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='omnitrust.com', port=443) at 0x7f14ba0b3410>, 'Connection to omnitrust.com timed out. (connect timeout=25)'))"
+   "status": "ok",
+   "via": "page:https://www.omnitrust.com/careers/",
+   "total": 5,
+   "matched": 0,
+   "secs": 0.6
   },
   {
    "name": "PKI Solutions",
@@ -701,7 +782,7 @@
    "via": "page:https://www.pkisolutions.com/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 2.7
+   "secs": 0.2
   },
   {
    "name": "Q.security",
@@ -722,7 +803,7 @@
    "via": "page:https://www.encryptionconsulting.com/careers/",
    "total": 4,
    "matched": 0,
-   "secs": 0.3
+   "secs": 0.4
   },
   {
    "name": "OpenSSL",
@@ -730,7 +811,7 @@
    "via": "page:https://openssl.foundation/get-involved/careers",
    "total": 0,
    "matched": 0,
-   "secs": 1.4
+   "secs": 1.0
   },
   {
    "name": "QIZ Security",
@@ -738,12 +819,15 @@
    "via": "page:https://qizsecurity.com/careers/",
    "total": 10,
    "matched": 0,
-   "secs": 1.2
+   "secs": 1.1
   },
   {
    "name": "AppViewX",
-   "status": "error",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.appviewx.com/"
+   "status": "ok",
+   "via": "greenhouse:appviewx",
+   "total": 14,
+   "matched": 0,
+   "secs": 0.2
   },
   {
    "name": "ANKATech",
@@ -760,8 +844,11 @@
   },
   {
    "name": "Noreg",
-   "status": "error",
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='noreg-inc.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='noreg-inc.eu', port=443) at 0x7f14ba0b3d40>, 'Connection to noreg-inc.eu timed out. (connect timeout=25)'))"
+   "status": "ok",
+   "via": "page:http://noreg-inc.eu/solution/security-coach-11",
+   "total": 0,
+   "matched": 0,
+   "secs": 2.1
   },
   {
    "name": "TrustAsia",
@@ -774,7 +861,7 @@
    "via": "page:https://datawh.info/en/jobs/",
    "total": 0,
    "matched": 0,
-   "secs": 4.8
+   "secs": 4.4
   },
   {
    "name": "01 Communique",
@@ -802,7 +889,7 @@
    "via": "page:https://www.fox-it.com/nl-en/careers/",
    "total": 0,
    "matched": 0,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "name": "Riscure (Keysight)",
@@ -817,7 +904,7 @@
   {
    "name": "Eye Security",
    "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
   },
   {
    "name": "Orange Cyberdefense",
@@ -825,7 +912,7 @@
    "via": "html",
    "total": 20,
    "matched": 0,
-   "secs": 0.1
+   "secs": 0.3
   },
   {
    "name": "Northwave",
@@ -833,7 +920,7 @@
    "via": "html",
    "total": 26,
    "matched": 16,
-   "secs": 1.0
+   "secs": 1.1
   },
   {
    "name": "Hunt & Hackett",
@@ -841,12 +928,15 @@
    "via": "page:https://www.huntandhackett.com/jobs",
    "total": 1,
    "matched": 1,
-   "secs": 0.3
+   "secs": 0.7
   },
   {
    "name": "Bureau Veritas Cybersecurity (Secura)",
-   "status": "error",
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.secura.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.secura.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+   "status": "ok",
+   "via": "page:https://cybersecurity.bureauveritas.com/careers",
+   "total": 35,
+   "matched": 6,
+   "secs": 3.0
   },
   {
    "name": "Computest",
@@ -854,7 +944,7 @@
    "via": "page:https://defion.security/nl/carrieres/",
    "total": 0,
    "matched": 0,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "name": "Brightsight (SGS)",
@@ -862,7 +952,7 @@
    "via": "page:https://www.brightsight.com/careers",
    "total": 2,
    "matched": 0,
-   "secs": 1.5
+   "secs": 1.1
   },
   {
    "name": "Compumatica",
@@ -870,7 +960,7 @@
    "via": "page:https://join.compumatica.com/",
    "total": 1,
    "matched": 1,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "name": "TNO",
@@ -891,7 +981,7 @@
    "via": "greenhouse",
    "total": 190,
    "matched": 0,
-   "secs": 0.0
+   "secs": 0.1
   },
   {
    "name": "Booking.com",
@@ -900,18 +990,27 @@
   },
   {
    "name": "AcademicTransfer · cryptography",
-   "status": "error",
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.academictransfer.com', port=443): Max retries exceeded with url: /en/jobs/?q=cryptography (Caused by NewConnectionError(\"HTTPSConnection(host='www.academictransfer.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"
+   "status": "ok",
+   "via": "html",
+   "total": 0,
+   "matched": 0,
+   "secs": 0.9
   },
   {
    "name": "AcademicTransfer · post-quantum",
-   "status": "error",
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.academictransfer.com', port=443): Max retries exceeded with url: /en/jobs/?q=post-quantum (Caused by NewConnectionError(\"HTTPSConnection(host='www.academictransfer.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"
+   "status": "ok",
+   "via": "html",
+   "total": 0,
+   "matched": 0,
+   "secs": 0.5
   },
   {
    "name": "AcademicTransfer · cyber security",
-   "status": "error",
-   "error": "ConnectionError: HTTPSConnectionPool(host='www.academictransfer.com', port=443): Max retries exceeded with url: /en/jobs/?q=cyber%20security (Caused by NewConnectionError(\"HTTPSConnection(host='www.academictransfer.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreach"
+   "status": "ok",
+   "via": "html",
+   "total": 0,
+   "matched": 0,
+   "secs": 0.7
   },
   {
    "name": "Qblox",
@@ -919,7 +1018,7 @@
    "via": "recruitee",
    "total": 21,
    "matched": 5,
-   "secs": 1.1
+   "secs": 0.8
   },
   {
    "name": "QuantWare",
@@ -932,15 +1031,15 @@
    "via": "lever",
    "total": 25,
    "matched": 0,
-   "secs": 0.0
+   "secs": 0.3
   },
   {
    "name": "Quantinuum",
    "status": "ok",
    "via": "lever",
-   "total": 121,
+   "total": 122,
    "matched": 0,
-   "secs": 1.3
+   "secs": 1.0
   },
   {
    "name": "Xanadu",
@@ -948,7 +1047,7 @@
    "via": "html",
    "total": 1,
    "matched": 0,
-   "secs": 0.7
+   "secs": 0.3
   },
   {
    "name": "Qolab",
@@ -956,7 +1055,7 @@
    "via": "page:https://qolab.ai/career",
    "total": 2,
    "matched": 0,
-   "secs": 0.9
+   "secs": 0.6
   },
   {
    "name": "QpiAI",
@@ -969,7 +1068,7 @@
    "via": "page:https://www.classiq.io/careers-page",
    "total": 24,
    "matched": 0,
-   "secs": 0.2
+   "secs": 0.4
   },
   {
    "name": "Applied Quantum",
@@ -977,7 +1076,7 @@
    "via": "page:https://appliedquantum.com/quantum-jobs",
    "total": 2,
    "matched": 0,
-   "secs": 1.6
+   "secs": 0.2
   },
   {
    "name": "Quantum Security Defence",
